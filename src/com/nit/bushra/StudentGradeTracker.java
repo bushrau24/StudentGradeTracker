@@ -10,11 +10,13 @@ public class StudentGradeTracker
 
 	static Scanner sc = new Scanner(System.in);
 
-	public static void main(String[] args) {
+	public static void main(String[] args) 
+	{
 
 		int choice;
 
-		do {
+		do 
+		{
 
 			System.out.println("\n========== STUDENT GRADE TRACKER ==========");
 			System.out.println("1. Add Student");
@@ -32,7 +34,8 @@ public class StudentGradeTracker
 
 			choice = sc.nextInt();
 
-			switch (choice) {
+			switch (choice)
+			{
 
 			case 1:
 				addStudent();
@@ -79,7 +82,8 @@ public class StudentGradeTracker
 
 			}
 
-		} while (choice != 10);
+		} 
+		while (choice != 10);
 
 	}
 
